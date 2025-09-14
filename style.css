@@ -1,0 +1,106 @@
+/* ======================================= */
+/* 공통 스타일: 폰트, 배경, 컨테이너 */
+/* ======================================= */
+/* 모든 요소에 폰트와 색상 초기값을 적용합니다. */
+* {
+    color: white;
+    font-family: 'Noto Sans KR', sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #000080, #4169e1);
+}
+
+.container {
+    width: 80%;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* ======================================= */
+/* 프로필 페이지 스타일 */
+/* ======================================= */
+h1 {
+    color: black;
+    margin: 20px;
+    padding: 10px;
+    border: 2px solid black;
+    background-color: white;
+}
+
+h2 {
+    border-bottom: 2px solid white;
+    padding-bottom: 5px;
+    color: white;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+strong {
+    color: #ffd700;
+}
+
+em {
+    color: #ff6347;
+}
+
+mark {
+    background-color: transparent;
+    color: yellow;
+}
+
+/* ======================================= */
+/* 혈액형 설문지 스타일 */
+/* ======================================= */
+#result {
+    color: white; /* 결과 텍스트의 글자색을 흰색으로 지정 */
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    color: black; /* 입력창의 글씨색을 검은색으로 변경 */
+}
+
+button {
+    background-color: #000080;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #4169e1;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+label {
+    margin-right: 20px;
+}
